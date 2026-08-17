@@ -1,5 +1,5 @@
 const CACHE_PREFIX = "encor-recall-shell-";
-const CACHE_NAME = CACHE_PREFIX + "v2-2026-08-17";
+const CACHE_NAME = CACHE_PREFIX + "v4-question-media-2026-08-17";
 const APP_SHELL = [
   "./index.html",
   "./manifest.webmanifest",
